@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VHS CLUB — Contato</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Exo+2:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .contact-section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8rem 2rem 4rem;
+    }
+    .contact-box { width: 100%; max-width: 560px; }
+    .contact-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3rem, 8vw, 5rem);
+      line-height: 1;
+      color: white;
+      margin-bottom: 0.3rem;
+    }
+    .contact-title span {
+      color: var(--neon-cyan);
+      text-shadow: 0 0 10px var(--neon-cyan), 0 0 40px rgba(0,245,255,0.4);
+    }
+    .contact-sub {
+      color: var(--text);
+      font-size: 0.95rem;
+      margin-bottom: 2.5rem;
+      font-style: italic;
+    }
+    .form-group { margin-bottom: 1.3rem; }
+    label {
+      display: block;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 0.9rem;
+      letter-spacing: 0.3em;
+      color: var(--neon-pink);
+      text-shadow: 0 0 6px var(--neon-pink);
+      margin-bottom: 0.4rem;
+    }
+    input, textarea {
+      width: 100%;
+      background: rgba(0,0,0,0.5);
+      border: 1px solid rgba(0,245,255,0.3);
+      color: white;
+      font-family: 'Exo 2', sans-serif;
+      font-size: 0.95rem;
+      padding: 0.8rem 1rem;
+      outline: none;
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+    input:focus, textarea:focus {
+      border-color: var(--neon-cyan);
+      box-shadow: 0 0 12px rgba(0,245,255,0.2);
+    }
+    textarea { resize: vertical; min-height: 130px; }
+    .btn-send {
+      margin-top: 1rem;
+      width: 100%;
+      padding: 1rem;
+      background: transparent;
+      border: 2px solid var(--neon-pink);
+      color: var(--neon-pink);
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.2rem;
+      letter-spacing: 0.3em;
+      cursor: pointer;
+      text-shadow: 0 0 8px var(--neon-pink);
+      box-shadow: 0 0 15px rgba(255,45,120,0.2);
+      transition: all 0.3s;
+    }
+    .btn-send:hover {
+      background: var(--neon-pink);
+      color: var(--dark);
+      text-shadow: none;
+      box-shadow: 0 0 30px rgba(255,45,120,0.5);
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 1.5rem;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 0.9rem;
+      letter-spacing: 0.25em;
+      color: var(--text);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    .back-link:hover { color: var(--neon-cyan); }
+  </style>
+</head>
+<body>
+  <div class="scanlines"></div>
+
+  <nav class="navbar">
+    <div class="logo">📼 VHS CLUB</div>
+    <div class="nav-links">
+      <a href="index.html">HOME</a>
+      <a href="contato.html" class="active">CONTATO</a>
+    </div>
+  </nav>
+
+  <section class="contact-section">
+    <div class="contact-box">
+      <div class="vhs-label" style="text-align:left; margin-bottom:0.8rem;">▶ TRANSMISSÃO DIRETA</div>
+      <h1 class="contact-title">FALE<br/><span>COMIGO</span></h1>
+      <p class="contact-sub">Manda uma mensagem — falo de cinema a qualquer hora!</p>
+
+      <form>
+        <div class="form-group">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" placeholder="Seu nome" />
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="seu@email.com" />
+        </div>
+        <div class="form-group">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" placeholder="Escreva aqui..."></textarea>
+        </div>
+        <button type="submit" class="btn-send">▶ ENVIAR MENSAGEM</button>
+      </form>
+
+      <a href="index.html" class="back-link">← VOLTAR AO INÍCIO</a>
+    </div>
+  </section>
+</body>
+</html>
